@@ -1,0 +1,9 @@
+
+{
+  "name": "risij.uk Blog",
+  "description": "A static blog website providing guides and tips for saving money at UK supermarkets. The design follows the 'GreenSoul' theme, using a fresh and clean aesthetic. The content is written in English with a friendly and casual tone of voice, using the Poppins font.",
+  "theme": "GreenSoul",
+  "font": "Poppins",
+  "language": "English (North America)",
+  "tone_of_voice": "Friendly & Casual"
+}
